@@ -1,39 +1,151 @@
-<h1 align="center">Привет 👋 Я AsyncClyud</h1> <h3 align="center">Backend-разработчик на Go — строю веб-сервисы и учусь на реальных проектах</h3> <p align="center"> <img src="https://skillicons.dev/icons?i=go,python,js,postgres,redis,html,css,tailwind,git,linux&theme=dark" /> </p>
-🧰 Стек:
+ <p align="center">
+  <br>
+  <strong>❝</strong>
+  <br><br>
+  <em>We have no choice but to rely on pure reason and simply forbid this foolish undertaking.</em>
+  <br><br>
+  <sub>— <strong>Philipp Mainländer</strong></sub>
+  <br>
+  <sub><a href="https://aldebaran.one/author/mayinlender_filipp/kniga_filosofiya_osvobojdeniya/">The Philosophy of Redemption</a></sub>
+  <br><br>
+</p>
 
-Языки
+---
 
-<p> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> </p>
+<h1 align="center">Hi, I'm AsyncClyud</h1>
 
-Backend
+<h3 align="center">Web Developer · Backend Developer · Rust Enthusiast</h3>
 
-<p> <img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/pgx-336791?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/net%2Fhttp-00ADD8?style=for-the-badge&logo=go&logoColor=white" /> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Building+Web+Applications;Developing+Backend+Services;Exploring+Rust+%26+Systems+Programming;Linux+Enthusiast" alt="Typing SVG" />
+</p>
 
-Базы данных
+<p align="center">
+  <a href="https://github.com/AsyncClyud">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Rust-7AA2F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/OS-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
 
-<p> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> </p>
+<p align="center">
+  Building web applications, backend services and native desktop software.
+</p>
 
-Frontend
+---
 
-<p> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /> </p>
+## About Me
 
-📌 Проект в разработке
+I'm a **Web Developer** interested in backend engineering, application architecture and systems programming.
 
-<img width="250" height="250" alt="FlaBaxxit logo" src="https://github.com/user-attachments/assets/05ec6c63-951f-48ca-98f3-7980bc3a28fa" />
+My primary language is **Go**, which I use for backend development and web services. Recently, I've been exploring **Rust**, particularly asynchronous programming and native desktop application development.
 
+- Developing REST APIs and backend services.
+- Working with relational databases and caching systems.
+- Exploring Rust and native desktop GUI development.
+- Interested in performance, resource efficiency and clean architecture.
+- Daily Linux user.
 
-**FlaBaxxit** — псевдо-социальная сеть на Go!
+---
 
-О проекте:
+## Tech Stack
 
-- Слоистая архитектура: repository → service → handler
-- Gin + pgx, PostgreSQL для хранения, Redis для кеширования
-- JWT-аутентификация с middleware для защищённых роутов.
-Прошёл нагрузочное тестирование и проверку на SQL-инъекции.
+**Languages**
 
-📊 GitHub-статистика
-<p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsyncClyud&theme=tokyonight&hide_border=true" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=go,rust,python,js&theme=dark" alt="Go, Rust, Python, JavaScript" />
+</p>
 
-📫 Связаться со мной
+**Backend & Databases**
 
-<a href="mailto:asyncclyud.contact@atomicmail.io"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p>
+<p>
+  <img src="https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgx-336791?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL and Redis" />
+  <img src="https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Reqwest-000000?style=flat-square&logo=rust&logoColor=white" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML, CSS, Tailwind CSS" />
+</p>
+
+**Desktop Development & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/egui-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/eframe-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=linux,git&theme=dark" alt="Linux and Git" />
+</p>
+
+---
+
+## Projects
+
+### Currently Working On
+
+#### [Zusteller](https://github.com/AsyncClyud/Zusteller)
+
+**A lightweight HTTP API client written in Rust.**
+
+A native Linux desktop application focused on simplicity, responsiveness and resource efficiency.
+
+**Built with:**
+
+`Rust` · `egui` · `eframe` · `reqwest` · `Tokio` · `OpenGL`
+
+**Features:**
+
+- HTTP methods: `GET`, `POST`, `PUT`, `PATCH`, `DELETE`.
+- Custom HTTP request headers.
+- Request body support.
+- Response viewing and copying.
+- Asynchronous HTTP request execution.
+- Native desktop interface.
+- AppImage distribution for Linux.
+
+---
+
+### Completed Projects
+
+#### [FlaBaxxit](https://github.com/AsyncClyud/FlaBaxxit)
+
+**A social-network-style web application built with Go.**
+
+A completed project focused on backend architecture, authentication, database management and performance testing.
+
+**Built with:**
+
+`Go` · `Gin` · `pgx` · `PostgreSQL` · `Redis` · `JWT`
+
+**Implementation:**
+
+- Layered architecture: Repository → Service → Handler.
+- JWT authentication.
+- Middleware for protected routes.
+- PostgreSQL for persistent storage.
+- Redis caching.
+- Load testing and SQL injection security checks.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsyncClyud&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## Contact
+
+<p align="center">
+  <a href="https://github.com/AsyncClyud">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
